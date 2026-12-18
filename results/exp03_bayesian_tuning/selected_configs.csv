@@ -1,0 +1,9 @@
+model,cell,lookback,units,dropout,lr,l2,dense,batch,vol_features,scale,n_params
+GRU,GRU,90,"(11, 5)",0.197984,0.005265,0.000009,0,128,False,garch,748
+GRU_meanobj,GRU,90,"(13, 6)",0.248864,0.006537,0.000018,0,128,False,garch,1020
+GRU_RS,GRU,90,"(14, 7)",0.168098,0.005365,0.000002,0,64,False,garch,1217
+LSTM,LSTM,40,"(34, 17)",0.268553,0.007963,0.000015,0,128,True,garch,8608
+GARCH-GRU,GRU,90,"(11, 5)",0.197984,0.005265,0.000009,0,128,False,garch,748
+GRU_FT,GRU,90,"(11, 5)",0.197984,0.005265,0.000009,0,128,False,garch,748
+GRU_ewma,GRU,90,"(11, 5)",0.197984,0.005265,0.000009,0,128,False,ewma,748
+GRU_none,GRU,90,"(11, 5)",0.197984,0.005265,0.000009,0,128,False,none,744

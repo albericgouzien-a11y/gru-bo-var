@@ -1,0 +1,4 @@
+study,method,search_seed,completed,pruned,best_J_robust,median_J_robust,share_trials_beating_static_q,best_trial_found_at
+GRU_tpe_s123,GRU_tpe,123,99,1,0.8093,0.8154,0.9899,81
+GRU_random_s1123,GRU_random,1123,76,24,0.8114,0.8398,0.9868,90
+LSTM_tpe_s2123,LSTM_tpe,2123,100,0,0.7837,0.8113,1.0000,68

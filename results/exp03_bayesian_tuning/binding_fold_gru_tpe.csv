@@ -1,0 +1,4 @@
+worst_fold,n_trials
+fold3: eval to 2019-12-31,91
+fold0: eval to 2009-12-31,6
+fold2: eval to 2016-12-31,2

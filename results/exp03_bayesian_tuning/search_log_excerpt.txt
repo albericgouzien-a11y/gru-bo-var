@@ -1,0 +1,18 @@
+v6 search plan: 3 studies x 100 trials (20 warm-up) = 300 trials
+--- study GRU_tpe_s123 ---
+   trials by state: {'COMPLETE': 99, 'PRUNED': 1}
+--- study GRU_random_s1123 ---
+   trials by state: {'COMPLETE': 76, 'PRUNED': 24}
+--- study LSTM_tpe_s2123 ---
+   trials by state: {'COMPLETE': 100, 'FAIL': 1}
+All searches finished. Session time: 0m09s
+
+Equal-budget comparison of the searches (pre-2020 folds only):
+H2 pre-2020: best robust objective by method, mean and spread over the independent searches
+Budget curve (best J_robust after b trials; v5.5 used b = 15 per search):
+GRU-TPE: Spearman rank correlation between mean and robust objective across trials = 0.917
+Worst fold per trial (which crisis drives the robust objective):
+
+fANOVA importance - GRU_tpe_s123
+
+fANOVA importance - LSTM_tpe_s2123

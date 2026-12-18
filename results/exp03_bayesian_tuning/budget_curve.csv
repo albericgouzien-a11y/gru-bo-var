@@ -1,0 +1,4 @@
+study,best@15,best@30,best@50,best@75,best@100,best_is_warmup,mean_s_per_trial
+GRU_tpe_s123,0.8132,0.8113,0.8107,0.8103,0.8093,False,37.6390
+GRU_random_s1123,0.8193,0.8136,0.8136,0.8118,0.8114,n/a,54.3073
+LSTM_tpe_s2123,0.7978,0.7978,0.7971,0.7837,0.7837,False,49.2301

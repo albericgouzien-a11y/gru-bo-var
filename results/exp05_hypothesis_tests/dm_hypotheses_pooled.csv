@@ -1,0 +1,9 @@
+hypothesis,ref,challenger,VaR,n_assets,rel_loss_gain,DM_stat,p_value,p_holm
+H1 GRU vs LSTM,LSTM,GRU,99%,4,-0.0034,-0.8624,0.3885,1.0
+H1 GRU vs LSTM,LSTM,GRU,95%,4,-0.0017,-0.8003,0.4236,1.0
+H2 TPE vs random,GRU_RS,GRU,99%,4,-0.0009,-0.3882,0.6979,1.0
+H2 TPE vs random,GRU_RS,GRU,95%,4,-0.0023,-0.8632,0.3880,1.0
+H3 robust vs mean obj.,GRU_meanobj,GRU,99%,4,-0.0003,-0.1878,0.8511,1.0
+H3 robust vs mean obj.,GRU_meanobj,GRU,95%,4,-0.0016,-0.7049,0.4809,1.0
+H4 hybrid vs plain,GRU_ewma,GRU,99%,4,-0.0098,-0.8342,0.4042,1.0
+H4 hybrid vs plain,GRU_ewma,GRU,95%,4,-0.0017,-0.3648,0.7153,1.0

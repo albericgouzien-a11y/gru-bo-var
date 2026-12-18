@@ -1,0 +1,92 @@
+{
+ "GRU": {
+  "cell": "GRU",
+  "lookback": 90,
+  "units": [
+   11,
+   5
+  ],
+  "dropout": 0.19798432095990906,
+  "lr": 0.005264942597885877,
+  "l2": 9.092721256248433e-06,
+  "dense": 0,
+  "batch": 128,
+  "vol_features": false,
+  "scale": "garch"
+ },
+ "GRU_meanobj": {
+  "cell": "GRU",
+  "lookback": 90,
+  "units": [
+   13,
+   6
+  ],
+  "dropout": 0.24886433049311327,
+  "lr": 0.006536667399622653,
+  "l2": 1.764325083304802e-05,
+  "dense": 0,
+  "batch": 128,
+  "vol_features": false,
+  "scale": "garch"
+ },
+ "GRU_RS": {
+  "cell": "GRU",
+  "lookback": 90,
+  "units": [
+   14,
+   7
+  ],
+  "dropout": 0.1680976442350241,
+  "lr": 0.0053645027688125815,
+  "l2": 2.0987330736779215e-06,
+  "dense": 0,
+  "batch": 64,
+  "vol_features": false,
+  "scale": "garch"
+ },
+ "LSTM": {
+  "cell": "LSTM",
+  "lookback": 40,
+  "units": [
+   34,
+   17
+  ],
+  "dropout": 0.26855266676414663,
+  "lr": 0.007963421136587321,
+  "l2": 1.5395958271959953e-05,
+  "dense": 0,
+  "batch": 128,
+  "vol_features": true,
+  "scale": "garch"
+ },
+ "GARCH-GRU": {
+  "cell": "GRU",
+  "lookback": 90,
+  "units": [
+   11,
+   5
+  ],
+  "dropout": 0.19798432095990906,
+  "lr": 0.005264942597885877,
+  "l2": 9.092721256248433e-06,
+  "dense": 0,
+  "batch": 128,
+  "vol_features": false,
+  "scale": "garch"
+ },
+ "GRU_FT": {
+  "cell": "GRU",
+  "lookback": 90,
+  "units": [
+   11,
+   5
+  ],
+  "dropout": 0.19798432095990906,
+  "lr": 0.005264942597885877,
+  "l2": 9.092721256248433e-06,
+  "dense": 0,
+  "batch": 128,
+  "vol_features": false,
+  "scale": "garch"
+ }
+}
